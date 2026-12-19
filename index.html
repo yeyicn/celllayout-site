@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CellLayout — Offline 3D Production Line Proposals in 10 Minutes</title>
+  <meta name="description" content="Lightweight 3D production line layout tool for custom automation builders and SMT integrators. Export a single offline HTML proposal your clients open in any browser.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="4" width="8" height="7" rx="1.5" stroke="#1b5e9e" stroke-width="2"/>
+          <rect x="14" y="4" width="8" height="7" rx="1.5" stroke="#18202c" stroke-width="2"/>
+          <rect x="2" y="14" width="20" height="6" rx="1.5" stroke="#18202c" stroke-width="2"/>
+          <path d="M10 7.5H14" stroke="#1b5e9e" stroke-width="2"/>
+        </svg>
+        <span>CellLayout</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workflow">Workflow</a>
+        <a href="#use-cases">Who It's For</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#sample">Request Free Sample</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="demo">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Turn 2D line concepts into interactive 3D proposals in 10 minutes.</h1>
+          <p class="hero-lead">
+            Built for custom machine builders and SMT line integrators. Assemble a 3D production line with live process animations and exploded station views, then export one offline HTML file your client can open in any browser—no CAD install, no cloud upload.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#sample">Get 1 Free Machine Modeled (48h)</a>
+            <a class="btn btn-secondary" href="#pricing">View Pricing</a>
+          </div>
+          <div class="hero-facts">
+            <span class="hero-fact">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Runs 100% locally (NDA-safe)
+            </span>
+            <span class="hero-fact">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Single-file HTML client viewer
+            </span>
+            <span class="hero-fact">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              STEP / GLB onboarding ready
+            </span>
+          </div>
+        </div>
+
+        <div class="stage-frame">
+          <div class="stage-bar">
+            <span class="stage-bar-left">
+              <span class="stage-dot" aria-hidden="true"></span>
+              <span>proposal-line-demo.html — Offline WebGL2 Viewer</span>
+            </span>
+            <span>25s Walkthrough</span>
+          </div>
+          <div class="stage-viewport">
+            <!-- Place your recorded demo.mp4 in the site/ folder to activate inline playback -->
+            <video id="demo-video" controls muted playsinline preload="metadata">
+              <source src="demo.mp4" type="video/mp4" onerror="document.getElementById('demo-video').style.display='none';document.getElementById('stage-fallback').style.display='flex';">
+            </video>
+            <div id="stage-fallback" class="stage-fallback" style="display:none;">
+              <svg width="320" height="160" viewBox="0 0 320 160" fill="none" aria-label="3D automation line schematic">
+                <rect x="20" y="92" width="280" height="10" rx="2" fill="#233247"/>
+                <rect x="34" y="42" width="58" height="54" rx="3" fill="#1e2d42" stroke="#38bdf8" stroke-width="1.5"/>
+                <rect x="44" y="54" width="38" height="20" rx="2" fill="#0f1724" stroke="#64748b"/>
+                <rect x="108" y="34" width="82" height="62" rx="3" fill="#1e2d42" stroke="#94a3b8" stroke-width="1.5"/>
+                <rect x="120" y="48" width="58" height="24" rx="2" fill="#0f1724" stroke="#38bdf8"/>
+                <rect x="206" y="46" width="76" height="50" rx="3" fill="#1e2d42" stroke="#94a3b8" stroke-width="1.5"/>
+                <circle cx="63" cy="34" r="3" fill="#22c55e"/>
+                <circle cx="149" cy="26" r="3" fill="#f59e0b"/>
+                <circle cx="244" cy="38" r="3" fill="#22c55e"/>
+                <path d="M92 70H108M190 70H206" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 3"/>
+                <text x="160" y="136" text-anchor="middle" fill="#9fb0c7" font-size="12" font-family="Segoe UI, sans-serif">Interactive 3D Line Layout · Animations · Exploded View</text>
+              </svg>
+            </div>
+          </div>
+          <div class="stage-caption">
+            <span>Drag stations · Watch live board flow · Double-click for exploded view</span>
+            <span>Zero browser plugins</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How pre-sales teams use CellLayout</h2>
+          <p>Designed to sit in front of detailed CAD so sales and proposal engineers win RFQs faster without waiting days for renderings.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <h3>Snap the line together</h3>
+            <p>Drop standard or custom machines onto the floor grid, align conveyors automatically, and verify overall footprint with live rulers and dimensions.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <h3>Inspect motion and internals</h3>
+            <p>Preview synchronized process animations across stations and double-click any machine to open a clean 3D exploded view during customer reviews.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <h3>Send one offline HTML file</h3>
+            <p>Export the entire interactive 3D proposal into a self-contained HTML file. Your client double-clicks it in Chrome, Edge, or Safari—no viewer install required.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="use-cases">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Built for automation builders and line integrators</h2>
+          <p>CellLayout does not replace SolidWorks or Inventor for mechanical detailing. It replaces flat 2D floor plans and static slides during early quoting.</p>
+        </div>
+
+        <div class="split-grid">
+          <div class="spec-panel">
+            <h3>Custom Automation &amp; Machine Builders</h3>
+            <p>Move from RFQ spec to an impressive 3D concept layout in minutes instead of tying up senior mechanical engineers for pre-sales renders.</p>
+            <ul class="spec-list">
+              <li>Quickly combine custom assembly, dispensing, laser, vision, and buffer stations</li>
+              <li>Convert your existing STEP or GLB machine models into lightweight animated modules</li>
+              <li>Send non-technical buyers an interactive 3D walkthrough they can spin on any laptop</li>
+            </ul>
+          </div>
+
+          <div class="spec-panel">
+            <h3>SMT Distributors &amp; Turnkey Integrators</h3>
+            <p>Help sales engineers configure multi-brand SMT lines on the fly and present clear footprint and line-flow visuals from the first meeting.</p>
+            <ul class="spec-list">
+              <li>Build a reusable 3D catalog of your core reflow ovens, conveyors, buffers, and partner machines</li>
+              <li>Adjust line length, machine spacing, and orientation live with the customer</li>
+              <li>Deliver white-labeled offline proposals branded with your company name and logo</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="nda-strip">
+          <div>
+            <strong>100% Offline Architecture for Strict NDA Projects</strong>
+            <p>CellLayout runs locally with zero external cloud dependencies. Your factory layouts, machine models, and client proposals never leave your machine or touch third-party servers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Simple annual licensing</h2>
+          <p>Priced for pre-sales teams—not enterprise simulation budgets. Commercial invoices and bank transfers (USD / EUR / SGD) available.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="plan">
+            <div class="plan-head">
+              <div class="plan-name-row">
+                <h3>Starter</h3>
+              </div>
+              <p class="plan-desc">For solo sales engineers and small custom shops.</p>
+              <div class="plan-price">$390 <span>/ year</span></div>
+            </div>
+            <ul class="plan-features">
+              <li>1 seat (local &amp; offline single-file editor)</li>
+              <li>Core standard equipment library</li>
+              <li>Unlimited offline HTML proposal exports</li>
+              <li>JSON layout import &amp; export</li>
+              <li>Email support</li>
+            </ul>
+            <a class="btn btn-secondary" href="mailto:riqo@getcelllayout.com?subject=CellLayout%20Starter%20Plan%20Inquiry">Get Starter</a>
+          </div>
+
+          <div class="plan plan-featured">
+            <div class="plan-head">
+              <div class="plan-name-row">
+                <h3>Pro</h3>
+                <span class="badge">Founding Partner: 50% Off Yr 1</span>
+              </div>
+              <p class="plan-desc">For active pre-sales teams pitching turnkey lines.</p>
+              <div class="plan-price">$790 <span>/ seat / year</span></div>
+            </div>
+            <ul class="plan-features">
+              <li>Everything in Starter</li>
+              <li>White-label HTML proposals (your company logo, no watermark)</li>
+              <li>3 custom 3D machine models converted per year (from STEP / GLB / photos)</li>
+              <li>Team-shared machine catalog &amp; layout templates</li>
+              <li>Priority email &amp; video walkthrough support</li>
+            </ul>
+            <a class="btn btn-primary" href="mailto:riqo@getcelllayout.com?subject=CellLayout%20Pro%20Founding%20Partner%20Inquiry">Apply for Founding Partner</a>
+          </div>
+
+          <div class="plan">
+            <div class="plan-head">
+              <div class="plan-name-row">
+                <h3>Enterprise</h3>
+              </div>
+              <p class="plan-desc">For regional distributors &amp; multi-engineer teams.</p>
+              <div class="plan-price">From $2,500</div>
+            </div>
+            <ul class="plan-features">
+              <li>Full custom brand/machine catalog built to spec (with animations &amp; exploded views)</li>
+              <li>Multi-seat team license or company-wide offline distribution</li>
+              <li>Dedicated onboarding session for sales &amp; proposal engineers</li>
+              <li>Direct commercial invoice &amp; wire transfer (ACH / SEPA / Wire)</li>
+            </ul>
+            <a class="btn btn-secondary" href="mailto:riqo@getcelllayout.com?subject=CellLayout%20Enterprise%20Catalog%20Inquiry">Contact for Enterprise</a>
+          </div>
+        </div>
+
+        <div class="pricing-note">
+          <span><strong>No lock-in guarantee:</strong> Every offline HTML proposal you export remains permanently usable by you and your clients, even if you choose not to renew.</span>
+          <span>Need individual machines modeled on demand? Additional custom 3D machine modules (with process animation &amp; exploded view) are available at $150–$300 per machine.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sample">
+      <div class="wrap">
+        <div class="cta-box">
+          <div>
+            <h2>Test it with one of your own machines — free in 48 hours</h2>
+            <p>Send us a STEP/GLB file (or photos + L×W×H dimensions) of one representative machine you pitch often. We will convert it into a lightweight interactive 3D sample with animation and exploded view in exchange for a 15-minute feedback call.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="mailto:riqo@getcelllayout.com?subject=Free%2048h%203D%20Machine%20Sample%20Request&body=Hi%20CellLayout%20Team%2C%0A%0ACompany%3A%20%0AMachine%20type%20%2F%20dimensions%3A%20%0APreferred%20time%20zone%20for%20a%2015-min%20walkthrough%3A%20">Request Free 3D Sample</a>
+            <span class="cta-email">Or email directly: riqo@getcelllayout.com</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 CellLayout. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund Policy</a>
+        <a href="mailto:riqo@getcelllayout.com">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
