@@ -356,6 +356,43 @@ button:focus-visible {
   color: var(--muted);
 }
 
+/* Editor Screenshots */
+.shots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.shot-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.shot-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--border);
+}
+
+.shot-card figcaption {
+  padding: 14px 18px;
+  font-size: 13px;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.shot-card figcaption strong {
+  color: var(--ink);
+  font-size: 14px;
+}
+
 /* Use Cases */
 .split-grid {
   display: grid;
@@ -656,6 +693,7 @@ button:focus-visible {
 @media (max-width: 920px) {
   .hero-grid,
   .steps-grid,
+  .shots-grid,
   .split-grid,
   .pricing-grid {
     grid-template-columns: 1fr;

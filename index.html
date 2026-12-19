@@ -72,7 +72,7 @@
           </div>
           <div class="stage-viewport">
             <!-- Place your recorded demo.mp4 in the site/ folder to activate inline playback -->
-            <video id="demo-video" controls muted playsinline preload="metadata">
+            <video id="demo-video" controls muted playsinline preload="metadata" poster="editor-ui.jpg">
               <source src="demo.mp4" type="video/mp4" onerror="document.getElementById('demo-video').style.display='none';document.getElementById('stage-fallback').style.display='flex';">
             </video>
             <div id="stage-fallback" class="stage-fallback" style="display:none;">
@@ -122,6 +122,23 @@
             <h3>Send one offline HTML file</h3>
             <p>Export the entire interactive 3D proposal into a self-contained HTML file. Your client double-clicks it in Chrome, Edge, or Safari—no viewer install required.</p>
           </div>
+        </div>
+
+        <div class="shots-grid">
+          <figure class="shot-card">
+            <img src="editor-ui.jpg" alt="CellLayout 3D production line editor interface showing equipment library, 6-station line layout, and dimension properties" width="1440" height="900" loading="lazy">
+            <figcaption>
+              <strong>Clean, non-CAD workspace for sales &amp; proposal engineers</strong>
+              <span>Drag machines from your library, snap to a 50 mm floor grid, and verify exact L×W×H footprint in real time.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot-card">
+            <img src="exploded-view.jpg" alt="CellLayout 3D exploded view of a 10-zone reflow oven with lifted hood and open cabinet doors" width="1440" height="900" loading="lazy">
+            <figcaption>
+              <strong>One-click 3D exploded views &amp; X-Ray shell inspection</strong>
+              <span>Double-click any station to reveal internal heating zones, conveyors, and sub-assemblies during live client reviews.</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
